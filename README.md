@@ -17,19 +17,20 @@ Each algorithm has parallel implementations:
 
 | Algorithm             | C++                                                      | Rust                                                   | Python                                             |
 | --------------------- | -------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------- |
-| Ellipsoid Method      | [ellalgo-cpp](https://github.com/luk036/ellalgo-cpp)     | [ellalgo-rs](https://github.com/luk036/ellalgo-rs)     | archived                                           |
+| Ellipsoid Method      | [ellalgo-cpp](https://github.com/luk036/ellalgo-cpp)     | [ellalgo-rs](https://github.com/luk036/ellalgo-rs)     | [ellalgo](https://github.com/luk036/ellalgo)       |
 | Physical Design       | [physdes-cpp](https://github.com/luk036/physdes-cpp)     | [physdes-rs](https://github.com/luk036/physdes-rs)     | [physdes-py](https://github.com/luk036/physdes-py) |
-| Network Optimization  | [netoptim-cpp](https://github.com/luk036/netoptim-cpp)   | [netoptim-rs](https://github.com/luk036/netoptim-rs)   | -                                                  |
-| Projective Geometry   | [projgeom-cpp](https://github.com/luk036/projgeom-cpp)   | [projgeom-rs](https://github.com/luk036/projgeom-rs)   | -                                                  |
-| Rational Trigonometry | [rat-trig-cpp](https://github.com/luk036/rat-trig-cpp)   | [rat-trig-rs](https://github.com/luk036/rat-trig-rs)   | -                                                  |
-| Checkpointing         | [ckpttn-cpp](https://github.com/luk036/ckpttn-cpp)       | [ckpttn-rs](https://github.com/luk036/ckpttn-rs)       | -                                                  |
-| LDS Generation        | lds-cpp                                                  | [lds-rs](https://github.com/luk036/lds-rs)             | lds-py                                             |
+| Network Optimization  | [netoptim-cpp](https://github.com/luk036/netoptim-cpp)   | [netoptim-rs](https://github.com/luk036/netoptim-rs)   | [netoptim](https://github.com/luk036/netoptim)     |
+| Projective Geometry   | [projgeom-cpp](https://github.com/luk036/projgeom-cpp)   | [projgeom-rs](https://github.com/luk036/projgeom-rs)   | [projgeom](https://github.com/luk036/projgeom)     |
+| Rational Trigonometry | [rat-trig-cpp](https://github.com/luk036/rat-trig-cpp)   | [rat-trig-rs](https://github.com/luk036/rat-trig-rs)   | [rat-trig](https://github.com/luk036/rat-trig)     |
+| Checkpointing         | [ckpttn-cpp](https://github.com/luk036/ckpttn-cpp)       | [ckpttn-rs](https://github.com/luk036/ckpttn-rs)       | [ckpttnpy](https://github.com/luk036/ckpttnpy)     |
+| LDS Generation        | [lds-gen-cpp](https://github.com/luk036/lds-gen-cpp)     | [lds-rs](https://github.com/luk036/lds-rs)             | [lds-gen](https://github.com/luk036/lds-gen)       |
 | Gray Code             | gray-code-cpp                                            | [gray-code-rs](https://github.com/luk036/gray-code-rs) | [gray-code](https://github.com/luk036/gray-code)   |
-| ECGen                 | [ecgen-cpp](https://github.com/luk036/ecgen-cpp)         | [ecgen-rs](https://github.com/luk036/ecgen-rs)         | ecgenpy                                            |
-| CSD Conversion        | [csd-cpp](https://github.com/luk036/csd-cpp)             | [csd-rs](https://github.com/luk036/csd-rs)             | -                                                  |
+| ECGen                 | [ecgen-cpp](https://github.com/luk036/ecgen-cpp)         | [ecgen-rs](https://github.com/luk036/ecgen-rs)         | [ec-gen](https://github.com/luk036/ec-gen)         |
+| CSD Conversion        | [csd-cpp](https://github.com/luk036/csd-cpp)             | [csd-rs](https://github.com/luk036/csd-rs)             | [csdigit](https://github.com/luk036/csdigit)       |
 | Fractions             | [fractions-cpp](https://github.com/luk036/fractions-cpp) | [fractions-rs](https://github.com/luk036/fractions-rs) | -                                                  |
-| Netlist/Hypergraph    | [netlistx-cpp](https://github.com/luk036/netlistx-cpp)   | [netlistx-rs](https://github.com/luk036/netlistx-rs)   | -                                                  |
-| Directed Graph        | xnetwork-cpp                                             | [digraphx-rs](https://github.com/luk036/digraphx-rs)   | -                                                  |
+| Netlist/Hypergraph    | [netlistx-cpp](https://github.com/luk036/netlistx-cpp)   | [netlistx-rs](https://github.com/luk036/netlistx-rs)   | [netlistx](https://github.com/luk036/netlistx)     |
+| Directed Graph        | [digraphx-cpp](https://github.com/luk036/digraphx-cpp)   | [digraphx-rs](https://github.com/luk036/digraphx-rs)   | [digraphx](https://github.com/luk036/digraphx)     |
+| Graph/Network         | [xnetwork-cpp](https://github.com/luk036/digraphx-cpp)   | -                                                      | -                                                  |
 
 ## Domain Areas
 
